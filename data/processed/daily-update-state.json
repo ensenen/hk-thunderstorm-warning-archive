@@ -1,17 +1,17 @@
 {
-  "started_at": "2026-12-01T16:34:29.708564+08:00",
-  "completed_at": "2026-12-01T16:34:49.199606+08:00",
+  "started_at": "2026-12-02T23:10:23.961651+08:00",
+  "completed_at": "2026-12-02T23:10:42.661884+08:00",
   "lookback_days": 2,
   "downloads": [
     {
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "index_status": 200,
       "bulletins": 0,
       "warning_links": 0,
       "errors": []
     },
     {
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "index_status": 200,
       "bulletins": 0,
       "warning_links": 0,
